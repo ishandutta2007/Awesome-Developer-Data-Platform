@@ -58,7 +58,7 @@ The global Developer Data Platform, Cloud Database (DBaaS), and Backend-as-a-Ser
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (Descending)*
+*Sorted by GitHub_Stars (Descending)*
 
 - **[Supabase](https://github.com/supabase/supabase)** [![GitHub Repo stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
   Complete open-source Backend-as-a-Service built around PostgreSQL, PostgREST, GoTrue auth, Realtime Elixir engine, Storage API, and Supabase Studio deployable via Docker or Kubernetes.
