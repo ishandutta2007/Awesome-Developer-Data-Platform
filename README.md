@@ -1,46 +1,45 @@
-# Awesome-Developer-Data-Platform
+<div align="center">
 
-## Top Developer Data Platform Ecosystem
+![Awesome Developer Data Platform Banner](assets/banner.svg)
 
+<p>
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Developer-Data-Platform/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <img src="https://img.shields.io/badge/Updated-December%202026-blue?style=flat-square" alt="Updated December 2026"/>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+</div>
 
-**Curated List of SaaS/Cloud Platforms & Open-Source GitHub Projects**  
+# 🚀 Awesome Developer Data Platform
 
-*Focused on Backend-as-a-Service (BaaS), Instant GraphQL/REST APIs, Serverless & Distributed Databases, Realtime Sync & Edge Data Engines*  
-
-**Last updated: December 2026**
-
-
+**Curated List of Top SaaS/Cloud Developer Data Platforms & Open-Source GitHub Projects**  
+*Focused on Backend-as-a-Service (BaaS), Instant GraphQL/REST APIs, Serverless & Distributed Databases, Realtime Sync & Edge Data Engines*
 
 This repository tracks notable **SaaS/cloud platforms** and **open-source projects** for **Developer Data Platforms**. These integrated platforms unify transactional data storage, instant REST/GraphQL API generation, real-time WebSocket subscriptions, built-in authentication, row-level authorization, edge functions, vector search, and database branching—accelerating application development from prototype to global scale.
 
+**Popular Ecosystems:** MongoDB Developer Data Platform, Supabase, Firebase, PlanetScale, Neon, CockroachDB, Couchbase Capella, Convex, Appwrite, Hasura, NocoDB, and PocketBase.
 
+---
 
-**Examples** include MongoDB Developer Data Platform, Supabase, Firebase, PlanetScale, Neon, CockroachDB, Couchbase Capella, Convex, Appwrite, and Hasura (the category leaders). 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
+---
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, full-stack Backend-as-a-Service (BaaS) suites, instant API generators, distributed SQL/NoSQL engines, and local-first sync databases — ideal for full-stack developers, backend engineers, mobile builders, and startup architects.
+## 📊 Sector Overview & Market Dynamics
 
+The global Developer Data Platform, Cloud Database (DBaaS), and Backend-as-a-Service (BaaS) market is estimated at **$70B–$90B+ in 2026**, driven by AI-native application development, serverless architectures, and real-time data needs. The sector is **moderately fragmented** rather than winner-take-all: hyperscalers (Google Firebase, AWS, MongoDB Atlas) anchor broad enterprise adoption, while specialized challengers (Supabase, Neon, PlanetScale, Convex, CockroachDB) capture rapid market share across distinct developer workflows.
 
+---
 
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,142 +54,115 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Convex](https://convex.dev)** | Reactive, TypeScript-first backend application platform featuring an ACID-compliant relational-document database, automatic real-time query subscriptions, scheduled jobs, and serverless functions. | Professional Plan: $25/developer/mo (up to 20 devs) | **Free Plan (Free Forever):** Up to 6 developers, 40 deployments, 0.5 GB DB storage, 1 GB/mo DB I/O, 1 MiB max document size | ~$128M+ Valuation (Series A; $110.5M total funding incl. $57M Series B) |
 | **[Appwrite Cloud](https://appwrite.io)** | Managed all-in-one Backend-as-a-Service (BaaS) platform providing databases, multi-provider authentication, file storage, serverless functions, and real-time APIs for web and mobile apps. | Pro Plan: $25/mo base (includes $10/mo compute credit) | **Free Plan (Free Forever):** 2 projects/org, 75,500 MAUs, 500K reads / 250K writes, 2 GB storage, 5 GB bandwidth, 750K executions; pauses after 1 week of inactivity | ~$100M+ Valuation (est. post-Series A; $37M total funding) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub Stars (Descending)*
 
-
-
-- **[Supabase (Self-Hosted Open-Source Stack)](https://github.com)**  
-
+- **[Supabase](https://github.com/supabase/supabase)** [![GitHub Repo stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
   Complete open-source Backend-as-a-Service built around PostgreSQL, PostgREST, GoTrue auth, Realtime Elixir engine, Storage API, and Supabase Studio deployable via Docker or Kubernetes.
 
+- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub Repo stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+  Open-source Airtable alternative that turns any MySQL, PostgreSQL, SQL Server, SQLite, or MariaDB database into a smart spreadsheet and instant REST/API platform.
 
-
-- **[Appwrite](https://github.com)**  
-
-  End-to-end open-source Backend-as-a-Service platform packaged as Docker microservices offering databases, OAuth/SSO authentication, blob storage, serverless runtimes, and real-time events.
-
-
-
-- **[PocketBase](https://github.com)**  
-
+- **[PocketBase](https://github.com/pocketbase/pocketbase)** [![GitHub Repo stars](https://img.shields.io/github/stars/pocketbase/pocketbase?style=social&color=white)](https://github.com/pocketbase/pocketbase/stargazers)  
   Ultra-lightweight, single-file open-source backend written in Go featuring an embedded SQLite database (in WAL mode), real-time subscriptions, built-in user auth, file storage, and an admin dashboard.
 
+- **[Appwrite](https://github.com/appwrite/appwrite)** [![GitHub Repo stars](https://img.shields.io/github/stars/appwrite/appwrite?style=social&color=white)](https://github.com/appwrite/appwrite/stargazers)  
+  End-to-end open-source Backend-as-a-Service platform packaged as Docker microservices offering databases, OAuth/SSO authentication, blob storage, serverless runtimes, and real-time events.
 
-
-- **[Hasura GraphQL Engine](https://github.com)**  
-
-  High-performance open-source engine written in Haskell that instantly exposes real-time GraphQL and REST APIs with granular row/column-level permissions over PostgreSQL, MySQL, and SQL Server.
-
-
-
-- **[PostgREST](https://github.com)**  
-
-  Standalone open-source web server that turns any PostgreSQL database directly into a fast, standards-compliant RESTful API using database schemas and roles for authorization.
-
-
-
-- **[Directus](https://github.com)**  
-
-  Open-source real-time API and headless data platform that wraps any SQL database with instant REST/GraphQL endpoints, granular RBAC, webhooks, and a no-code data studio.
-
-
-
-- **[Nhost](https://github.com)**  
-
-  Open-source Firebase alternative built with PostgreSQL, Hasura GraphQL, authentication, file storage, and serverless functions with GitOps-driven configuration.
-
-
-
-- **[Parse Server](https://github.com)**  
-
-  Battle-tested open-source Backend-as-a-Service framework for Node.js/Express backed by MongoDB or PostgreSQL with push notifications, LiveQuery real-time sync, and ACLs.
-
-
-
-- **[Convex Backend (Open Source)](https://github.com)**  
-
-  Open-source self-hosted version of the Convex reactive database and serverless function runtime written in Rust, supporting end-to-end TypeScript reactivity and ACID transactions.
-
-
-
-- **[Neon (Open-Source Storage & Compute Engine)](https://github.com)**  
-
-  Open-source serverless PostgreSQL architecture written in Rust separating compute nodes from multi-tenant page servers and S3 object storage to enable instant copy-on-write branching.
-
-
-
-- **[CockroachDB (Source-Available / Open Core)](https://github.com)**  
-
-  Distributed, resilient SQL database written in Go engineered for geo-distributed replication, survivable consensus (Raft), and horizontal scalability.
-
-
-
-- **[YugabyteDB](https://github.com)**  
-
-  High-performance, Apache 2.0-licensed distributed SQL database built on PostgreSQL query layer and RocksDB/Raft storage for cloud-native transactional applications.
-
-
-
-- **[TiDB (PingCAP)](https://github.com)**  
-
+- **[TiDB (PingCAP)](https://github.com/pingcap/tidb)** [![GitHub Repo stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
   Open-source, MySQL-compatible distributed HTAP database separating stateless SQL compute nodes from distributed transactional key-value storage (TiKV) and columnar analytics (TiFlash).
 
+- **[Directus](https://github.com/directus/directus)** [![GitHub Repo stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+  Open-source real-time API and headless data platform that wraps any SQL database with instant REST/GraphQL endpoints, granular RBAC, webhooks, and a no-code data studio.
 
-
-- **[Vitess](https://github.com)**  
-
-  CNCF graduated open-source database clustering system for horizontal sharding of MySQL, powering PlanetScale and hyperscale cloud-native applications.
-
-
-
-- **[SurrealDB](https://github.com)**  
-
+- **[SurrealDB](https://github.com/surrealdb/surrealdb)** [![GitHub Repo stars](https://img.shields.io/github/stars/surrealdb/surrealdb?style=social&color=white)](https://github.com/surrealdb/surrealdb/stargazers)  
   Modern, multi-model open-source cloud database written in Rust combining relational, document, graph, and vector querying with built-in WebSocket live queries and client-side permissions.
 
+- **[CockroachDB](https://github.com/cockroachdb/cockroach)** [![GitHub Repo stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
+  Distributed, resilient SQL database written in Go engineered for geo-distributed replication, survivable consensus (Raft), and horizontal scalability.
 
+- **[Hasura GraphQL Engine](https://github.com/hasura/graphql-engine)** [![GitHub Repo stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white)](https://github.com/hasura/graphql-engine/stargazers)  
+  High-performance open-source engine written in Haskell that instantly exposes real-time GraphQL and REST APIs with granular row/column-level permissions over PostgreSQL, MySQL, and SQL Server.
 
-- **[FerretDB](https://github.com)**  
+- **[PostgREST](https://github.com/PostgREST/postgrest)** [![GitHub Repo stars](https://img.shields.io/github/stars/PostgREST/postgrest?style=social&color=white)](https://github.com/PostgREST/postgrest/stargazers)  
+  Standalone open-source web server that turns any PostgreSQL database directly into a fast, standards-compliant RESTful API using database schemas and roles for authorization.
 
-  Truly open-source (Apache 2.0) MongoDB-compatible document database proxy that translates MongoDB wire protocol queries into SQL on top of PostgreSQL and SQLite.
+- **[Neon (Open-Source Storage & Compute Engine)](https://github.com/neondatabase/neon)** [![GitHub Repo stars](https://img.shields.io/github/stars/neondatabase/neon?style=social&color=white)](https://github.com/neondatabase/neon/stargazers)  
+  Open-source serverless PostgreSQL architecture written in Rust separating compute nodes from multi-tenant page servers and S3 object storage to enable instant copy-on-write branching.
 
-
-
-- **[ElectricSQL](https://github.com)**  
-
-  Open-source Postgres sync engine enabling developers to stream subsets of PostgreSQL data ("Shapes") over HTTP directly into local-first web and mobile apps.
-
-
-
-- **[PowerSync](https://github.com)**  
-
-  Open-source sync engine bridging backend PostgreSQL/MongoDB databases with client-side SQLite for instant offline-first reactivity in mobile and web applications.
-
-
-
-- **[RxDB](https://github.com)**  
-
+- **[RxDB](https://github.com/pubkey/rxdb)** [![GitHub Repo stars](https://img.shields.io/github/stars/pubkey/rxdb?style=social&color=white)](https://github.com/pubkey/rxdb/stargazers)  
   Fast, local-first, reactive JavaScript/TypeScript NoSQL database for browsers, Electron, and React Native with bidirectional replication plugins for GraphQL, CouchDB, and Supabase.
 
+- **[Teable](https://github.com/teableio/teable)** [![GitHub Repo stars](https://img.shields.io/github/stars/teableio/teable?style=social&color=white)](https://github.com/teableio/teable/stargazers)  
+  Open-source, Postgres-powered no-code relational database and developer API platform supporting millions of rows with real-time collaboration.
 
+- **[Vitess](https://github.com/vitessio/vitess)** [![GitHub Repo stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
+  CNCF graduated open-source database clustering system for horizontal sharding of MySQL, powering PlanetScale and hyperscale cloud-native applications.
 
-- **[CouchDB (Apache CouchDB)](https://github.com)**  
+- **[Parse Server](https://github.com/parse-community/parse-server)** [![GitHub Repo stars](https://img.shields.io/github/stars/parse-community/parse-server?style=social&color=white)](https://github.com/parse-community/parse-server/stargazers)  
+  Battle-tested open-source Backend-as-a-Service framework for Node.js/Express backed by MongoDB or PostgreSQL with push notifications, LiveQuery real-time sync, and ACLs.
 
+- **[PouchDB](https://github.com/pouchdb/pouchdb)** [![GitHub Repo stars](https://img.shields.io/github/stars/pouchdb/pouchdb?style=social&color=white)](https://github.com/pouchdb/pouchdb/stargazers)  
+  Open-source in-browser JavaScript database inspired by Apache CouchDB that stores data locally in IndexedDB and syncs automatically when online.
+
+- **[libSQL (Turso)](https://github.com/tursodatabase/libsql)** [![GitHub Repo stars](https://img.shields.io/github/stars/tursodatabase/libsql?style=social&color=white)](https://github.com/tursodatabase/libsql/stargazers)  
+  Open-source, open-contribution fork of SQLite created by Turso, adding HTTP/WebSocket access, embedded replicas, and edge-native replication.
+
+- **[Gel (formerly EdgeDB)](https://github.com/geldata/gel)** [![GitHub Repo stars](https://img.shields.io/github/stars/geldata/gel?style=social&color=white)](https://github.com/geldata/gel/stargazers)  
+  Open-source graph-relational database built on top of PostgreSQL, offering a strict schema, EdgeQL query language, and built-in migrations.
+
+- **[Convex Backend (Open Source)](https://github.com/get-convex/convex-backend)** [![GitHub Repo stars](https://img.shields.io/github/stars/get-convex/convex-backend?style=social&color=white)](https://github.com/get-convex/convex-backend/stargazers)  
+  Open-source self-hosted version of the Convex reactive database and serverless function runtime written in Rust, supporting end-to-end TypeScript reactivity and ACID transactions.
+
+- **[FerretDB](https://github.com/FerretDB/FerretDB)** [![GitHub Repo stars](https://img.shields.io/github/stars/FerretDB/FerretDB?style=social&color=white)](https://github.com/FerretDB/FerretDB/stargazers)  
+  Truly open-source (Apache 2.0) MongoDB-compatible document database proxy that translates MongoDB wire protocol queries into SQL on top of PostgreSQL and SQLite.
+
+- **[YugabyteDB](https://github.com/yugabyte/yugabyte-db)** [![GitHub Repo stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
+  High-performance, Apache 2.0-licensed distributed SQL database built on PostgreSQL query layer and RocksDB/Raft storage for cloud-native transactional applications.
+
+- **[InstantDB](https://github.com/instantdb/instant)** [![GitHub Repo stars](https://img.shields.io/github/stars/instantdb/instant?style=social&color=white)](https://github.com/instantdb/instant/stargazers)  
+  Open-source client-side Firebase alternative for modern web apps with optimistic updates, offline mode, and real-time relational queries.
+
+- **[ElectricSQL](https://github.com/electric-sql/electric)** [![GitHub Repo stars](https://img.shields.io/github/stars/electric-sql/electric?style=social&color=white)](https://github.com/electric-sql/electric/stargazers)  
+  Open-source Postgres sync engine enabling developers to stream subsets of PostgreSQL data ("Shapes") over HTTP directly into local-first web and mobile apps.
+
+- **[Nhost](https://github.com/nhost/nhost)** [![GitHub Repo stars](https://img.shields.io/github/stars/nhost/nhost?style=social&color=white)](https://github.com/nhost/nhost/stargazers)  
+  Open-source Firebase alternative built with PostgreSQL, Hasura GraphQL, authentication, file storage, and serverless functions with GitOps-driven configuration.
+
+- **[Apache CouchDB](https://github.com/apache/couchdb)** [![GitHub Repo stars](https://img.shields.io/github/stars/apache/couchdb?style=social&color=white)](https://github.com/apache/couchdb/stargazers)  
   Pioneering open-source JSON document database built in Erlang featuring an HTTP/REST API, multi-master replication, and seamless offline sync with PouchDB.
 
+- **[TrailBase](https://github.com/trailbaseio/trailbase)** [![GitHub Repo stars](https://img.shields.io/github/stars/trailbaseio/trailbase?style=social&color=white)](https://github.com/trailbaseio/trailbase/stargazers)  
+  Blazing-fast, single-executable open-source application server written in Rust combining SQLite, V8/JS runtime, auth, and real-time APIs.
 
+- **[Kuzzle](https://github.com/kuzzleio/kuzzle)** [![GitHub Repo stars](https://img.shields.io/github/stars/kuzzleio/kuzzle?style=social&color=white)](https://github.com/kuzzleio/kuzzle/stargazers)  
+  Open-source backend platform offering real-time pub/sub, geofencing, authentication, and multi-protocol APIs (REST, WebSocket, MQTT) over Elasticsearch and Redis.
 
-### Additional Strong Open-Source Options
+- **[WunderGraph Cosmo](https://github.com/wundergraph/cosmo)** [![GitHub Repo stars](https://img.shields.io/github/stars/wundergraph/cosmo?style=social&color=white)](https://github.com/wundergraph/cosmo/stargazers)  
+  Open-source GraphQL Federation platform and API gateway uniting distributed databases and microservices into a single developer data graph.
 
+---
 
+## 🤝 How to Contribute
 
-- **[Kuzzle](https://github.com)** — Open-source backend platform offering real-time pub/sub, geofencing, authentication, and multi-protocol APIs (REST, WebSocket, MQTT) over Elasticsearch and Redis.
+Contributions are welcome! Open a Pull Request to add or update entries. Please keep descriptions factual, include official links, and follow the existing formatting.
 
-- **[TrailBase](https://github.com)** — Blazing-fast, single-executable open-source application server written in Rust combining SQLite, V8/JS runtime, auth, and real-time APIs.
+---
 
-- **[WunderGraph Cosmo](https://github.com)** — Open-source GraphQL Federation platform and API gateway uniting distributed databases and microservices into a single developer data graph.
+## ⭐ Star History
 
-- **[PouchDB](https://github.com)** — Open-source in-browser JavaScript database inspired by Apache CouchDB that stores data locally in IndexedDB and syncs automatically when online.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Developer-Data-Platform&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Developer-Data-Platform&type=date&legend=top-left)
 
-- **[Teable](https://github.com)** — Open-source, Postgres-powered no-code relational database and developer API platform supporting millions of rows with real-time collaboration.
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Developer Data Platform**! If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** and contribute new platforms or updates
+- 📢 **Share** it with your team and developer community
+
+[![Buy Me A Coffee / Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
