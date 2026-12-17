@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Developer Data Platform (Atlas)](https://mongodb.com)**  
-
-  Unified cloud developer data platform combining operational document storage, Atlas Search, Vector Search, Stream Processing, and multi-cloud global clusters in a single API.
-
-
-
-- **[Supabase](https://supabase.com)**  
-
-  Cloud Postgres developer platform providing instant auto-generated REST and GraphQL APIs, built-in authentication, real-time database listeners, S3-compatible storage, pgvector, and Deno Edge Functions.
-
-
-
-- **[Firebase (Google Cloud)](https://google.com)**  
-
-  Comprehensive mobile and web app development platform featuring Cloud Firestore real-time NoSQL databases, Firebase Authentication, Cloud Functions, Hosting, and offline sync SDKs.
-
-
-
-- **[PlanetScale](https://planetscale.com)**  
-
-  Serverless MySQL and Postgres developer platform powered by Vitess offering isolated database branching, non-blocking zero-downtime schema migrations, and horizontal sharding.
-
-
-
-- **[Neon](https://neon.tech)**  
-
-  Serverless Postgres platform separating storage and compute to deliver instant copy-on-write database branching, auto-scaling, scale-to-zero, and point-in-time recovery.
-
-
-
-- **[CockroachDB Cloud](https://cockroachlabs.com)**  
-
-  Distributed, cloud-native SQL database delivering PostgreSQL wire compatibility, multi-region survivability, serializable ACID transactions, and automated horizontal scaling.
-
-
-
-- **[Couchbase Capella](https://couchbase.com)**  
-
-  Fully managed cloud NoSQL database-as-a-service combining memory-first key-value caching, SQL++ querying, full-text/vector search, and offline-first mobile sync (App Services).
-
-
-
-- **[Convex](https://convex.dev)**  
-
-  Reactive, TypeScript-first backend application platform featuring an ACID-compliant relational-document database, automatic real-time query subscriptions, scheduled jobs, and serverless functions.
-
-
-
-- **[Appwrite Cloud](https://appwrite.io)**  
-
-  Managed all-in-one Backend-as-a-Service (BaaS) platform providing databases, multi-provider authentication, file storage, serverless functions, and real-time APIs for web and mobile apps.
-
-
-
-- **[Hasura DDN (Data Delivery Network)](https://hasura.io)**  
-
-  Cloud-native federated GraphQL and API platform instantly connecting microservices, PostgreSQL, MongoDB, and warehouses into a unified, low-latency semantic data graph with fine-grained RBAC.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Firebase (Google Cloud)](https://google.com)** | Comprehensive mobile and web app development platform featuring Cloud Firestore real-time NoSQL databases, Firebase Authentication, Cloud Functions, Hosting, and offline sync SDKs. | Blaze (Pay-as-you-go): $0 base + usage beyond free quota (e.g., Firestore reads/writes, Cloud Functions) | **Spark Plan (Free Forever):** 1 GiB Firestore storage, 50K reads/day, 20K writes/day, 20K deletes/day, 50K Auth MAUs, 2M Cloud Functions invocations/mo, 10 GiB/mo Hosting | ~$3T–$4T Market Cap (Alphabet Inc.); ~$471B TTM revenue |
+| **[MongoDB Developer Data Platform (Atlas)](https://mongodb.com)** | Unified cloud developer data platform combining operational document storage, Atlas Search, Vector Search, Stream Processing, and multi-cloud global clusters in a single API. | Flex Tier: ~$0.011/hr (~$8–$30/mo max); Dedicated M10: ~$0.08/hr (~$56–$57/mo) | **M0 Free Cluster (Free Forever):** 512 MB storage, shared RAM/vCPU, 500 max connections, ~100 ops/sec, 10 GB in/out per week, pauses after 30 days of inactivity | ~$19B–$21B Market Cap; ~$2.46B annual revenue |
+| **[Supabase](https://supabase.com)** | Cloud Postgres developer platform providing instant auto-generated REST and GraphQL APIs, built-in authentication, real-time database listeners, S3-compatible storage, pgvector, and Deno Edge Functions. | Pro Plan: $25/mo base (includes $10/mo compute credit) + usage overages | **Free Plan (Free Forever):** Up to 2 active projects, 500 MB DB/project, 50,000 MAUs, 1 GB file storage, 5 GB origin + 5 GB cached egress; pauses after 1 week of inactivity | ~$10.5B Valuation; ~$170M–$250M+ ARR |
+| **[CockroachDB Cloud](https://cockroachlabs.com)** | Distributed, cloud-native SQL database delivering PostgreSQL wire compatibility, multi-region survivability, serializable ACID transactions, and automated horizontal scaling. | Basic: $0/mo + usage; Standard (Provisioned): $0.18/hr (2 vCPU) + storage | **Basic Free Allowance (Free Forever):** 50M Request Units (RUs) and 10 GiB storage/mo; **Free Trial:** 30-day trial with $400 in credits | ~$5B Valuation (Series F) |
+| **[Couchbase Capella](https://couchbase.com)** | Fully managed cloud NoSQL database-as-a-service combining memory-first key-value caching, SQL++ querying, full-text/vector search, and offline-first mobile sync (App Services). | Basic / Developer Pro: Consumption-based per node-hour (tiered credits by cloud/region) | **Free Tier (Free Forever):** 1-node operational cluster (~8 GB RAM) with SQL++, Vector Search, and App Services; pauses if left inactive | ~$1.35B Market Cap (pre-take-private); ~$210M–$230M annual revenue (~$260M+ ARR) |
+| **[Neon](https://neon.tech)** | Serverless Postgres platform separating storage and compute to deliver instant copy-on-write database branching, auto-scaling, scale-to-zero, and point-in-time recovery. | Launch Plan: $0/mo base; $0.106/CU-hr compute + $0.35/GB-mo storage (typical MVP ~$15–$20/mo) | **Free Plan (Free Forever):** 100 projects, 100 CU-hrs/mo per project, 1 GB storage/project, autoscale up to 2 CU (8 GB RAM), 10 branches/project, 5 GB transfer, scale-to-zero after 5 min | ~$1B Valuation (acquired by Databricks in May 2025) |
+| **[Hasura DDN (Data Delivery Network)](https://hasura.io)** | Cloud-native federated GraphQL and API platform instantly connecting microservices, PostgreSQL, MongoDB, and warehouses into a unified, low-latency semantic data graph with fine-grained RBAC. | Base Plan: $5/active model/mo; Advanced: $30/active model/mo | **DDN Trial / Legacy v2 Free Tier:** DDN public free tier phased out in favor of tailored trials; legacy v2 Cloud Free Tier capped at 3M requests/mo and 100 MB–1 GB data passthrough | ~$1B Valuation (Series C) |
+| **[PlanetScale](https://planetscale.com)** | Serverless MySQL and Postgres developer platform powered by Vitess offering isolated database branching, non-blocking zero-downtime schema migrations, and horizontal sharding. | PlanetScale Postgres: $5/mo (PS-5, 1/16 vCPU, 512 MB RAM); HA Postgres: $15/mo; Vitess: $39/mo | **No Free Tier:** Free tier retired; no time-bound free trial (self-serve entry starts at $5/mo with 10 GB storage and 100 GB egress) | ~$565M Valuation (Series C) |
+| **[Convex](https://convex.dev)** | Reactive, TypeScript-first backend application platform featuring an ACID-compliant relational-document database, automatic real-time query subscriptions, scheduled jobs, and serverless functions. | Professional Plan: $25/developer/mo (up to 20 devs) | **Free Plan (Free Forever):** Up to 6 developers, 40 deployments, 0.5 GB DB storage, 1 GB/mo DB I/O, 1 MiB max document size | ~$128M+ Valuation (Series A; $110.5M total funding incl. $57M Series B) |
+| **[Appwrite Cloud](https://appwrite.io)** | Managed all-in-one Backend-as-a-Service (BaaS) platform providing databases, multi-provider authentication, file storage, serverless functions, and real-time APIs for web and mobile apps. | Pro Plan: $25/mo base (includes $10/mo compute credit) | **Free Plan (Free Forever):** 2 projects/org, 75,500 MAUs, 500K reads / 250K writes, 2 GB storage, 5 GB bandwidth, 750K executions; pauses after 1 week of inactivity | ~$100M+ Valuation (est. post-Series A; $37M total funding) |
 
 
 
